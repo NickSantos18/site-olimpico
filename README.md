@@ -137,6 +137,5 @@ Este projeto é apenas para fins educacionais.
 
 ## 👨‍💻 Autor
 
-Desenvolvido por **[Seu Nome]**
-
+Desenvolvido por Nicolas Fernandes Santos
 ---
